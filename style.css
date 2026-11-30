@@ -1,0 +1,18 @@
+body {
+  background-color: lightgreen;
+  font-family: Arial, sans-serif;
+}
+h1 {
+  color: darkblue;
+  text-decoration: bold;
+  text-align: center;
+}
+h2 {
+  color: navy;
+}
+.chill {
+  background-color: yellow;
+  color: orange;
+  font-weight: bold;
+  border: 2px solid red;
+}
