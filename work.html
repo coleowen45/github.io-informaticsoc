@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owen Cole | My Work</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="site-title">Owen Cole's Portfolio</p>
+      <nav>
+        <a href="index.html">About Me</a>
+        <a href="work.html" aria-current="page">My Work</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>My Work</h1>
+      <p class="intro">Projects I made this semester: generative art, a Strudel song, and data visualizations in R.</p>
+
+      <!-- ========== 1. Generative Art ========== -->
+      <section class="card">
+        <h2>Generative Art: Owen's Abstraction</h2>
+        <!-- Replace both links below with your p5.js sketch.
+             Embed:  https://editor.p5js.org/USERNAME/full/SKETCH_ID
+             Open:   https://editor.p5js.org/USERNAME/sketches/SKETCH_ID -->
+        <iframe class="embed"
+                src="https://editor.p5js.org/owenleecole/full/NwOoFb8kl"
+                title="Owen Cole's generative art sketch"></iframe>
+        <p><a class="open-link" href="https://editor.p5js.org/owenleecole/sketches/NwOoFb8kl" target="_blank" rel="noopener">Open my generative art in a new tab</a></p>
+        <p>Owen's Abstraction is a generative piece made of lines that shift in direction and length, showing how hectic things have felt lately with my final assignments piling up. While making it, I learned how much tweaking the angles changes the whole drawing. I also found it interesting that the program decides on its own when to start and stop each line, so every run creates a different, random pattern.</p>
+      </section>
+
+      <!-- ========== 2. Strudel Song ========== -->
+      <section class="card">
+        <h2>Strudel Song: Owen's Melody</h2>
+        <!-- Paste your full Strudel share link (starts with https://strudel.cc/#...) in BOTH places below -->
+        <iframe class="embed"
+                src="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKLy9wZXJjdXNzaW9uCiQ6IHMoImJkIHNkIFtiZCBiZF0gc2QgfiBoaCo0IHNkIH4iKQogIC5iYW5rKCJSb2xhbmRUUjgwOCIpCgovL21lbG9keQokOiBuKCI8MCAyIDQgNj4qMiIpCiAgLnNjYWxlKCJBOm1pbm9yIikKICAuc291bmQoInRyaWFuZ2xlIikKICAuYWRkKCI8MCAxMj4iKQogIC5zbG93KDIpCgovL2hhcm1vbnkKJDogbigiMCBfIF8gNCIpCiAgLnNjYWxlKCJBOm1pbm9yIikKICAuc291bmQoInNpbmUiKQogIC5nYWluKDAuNCkg"
+                title="Owen Cole's Strudel song"></iframe>
+        <p><a class="open-link" href="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKLy9wZXJjdXNzaW9uCiQ6IHMoImJkIHNkIFtiZCBiZF0gc2QgfiBoaCo0IHNkIH4iKQogIC5iYW5rKCJSb2xhbmRUUjgwOCIpCgovL21lbG9keQokOiBuKCI8MCAyIDQgNj4qMiIpCiAgLnNjYWxlKCJBOm1pbm9yIikKICAuc291bmQoInRyaWFuZ2xlIikKICAuYWRkKCI8MCAxMj4iKQogIC5zbG93KDIpCgovL2hhcm1vbnkKJDogbigiMCBfIF8gNCIpCiAgLnNjYWxlKCJBOm1pbm9yIikKICAuc291bmQoInNpbmUiKQogIC5nYWluKDAuNCkg" target="_blank" rel="noopener">Open my Strudel song in a new tab</a> (press play to hear it)</p>
+        <p>This song layers three parts written in code: a Roland TR-808 drum beat, a triangle-wave melody climbing through the A minor scale, and a soft sine-wave harmony underneath. Every other cycle the melody jumps up an octave, which keeps the loop from sounding repetitive. I learned how Strudel lets you stack separate patterns with <code>$:</code> so they play at the same time, and how using <code>.scale()</code> keeps every note in key without having to write out each pitch.</p>
+      </section>
+
+      <!-- ========== 3. R Data Visualizations ========== -->
+      <section class="card">
+        <h2>R Data Visualizations: R You Watching? (The Office)</h2>
+        <p>For this project I used R to explore episode data for <em>The Office</em> from TVmaze, which covers 202 aired episodes. I made a histogram, a line graph and a bar chart, then customized each one's colors, labels and titles so the title states the main finding.</p>
+        <div class="viz-grid">
+          <figure>
+            <img src="images/r-viz-1.png" alt="Histogram of ratings for 202 episodes of The Office, with episode rating from 6 to 10 on the x-axis and number of episodes on the y-axis. Most bars sit between 7.5 and 8.5, and the tallest bar, about 42 episodes, is just above 8. A longer tail stretches toward lower ratings near 6.7, and only a few episodes score above 9.">
+            <figcaption><strong>Most Office Episodes Land Between 7.5 and 8.5.</strong> This histogram shows how the show's episode ratings are spread out, and most of them cluster right around 8. The shape is slightly left-skewed, so I predicted the median would be higher than the mean. Checking in R confirmed it: the median is 8.1 and the mean is about 8.03.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/r-viz-2.png" alt="Line graph of episode ratings for The Office in airing order, episodes 1 to 202, on a scale from 6 to 10. Ratings mostly stay between 8 and 8.5 in the first half of the series, then drift lower, dropping to around 7 to 7.5 near episodes 155 to 190, which is Season 8. The lowest point is 6.7. The line spikes sharply at the very end, reaching 9.5 for the series finale.">
+            <figcaption><strong>The Office Peaks Early, Slumps in Season 8, Then Rallies.</strong> This line graph follows every episode's rating in the order it aired. Season 8 stands out as the low point, averaging about 7.4 compared to 8.0 to 8.4 in Seasons 1 to 7, and it includes the lowest-rated episode, "Gettysburg" (6.7). What I found most interesting was the sharp jump at the end, where the series finale is the highest-rated episode at 9.5.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/r-viz-3.png" alt="Horizontal bar chart showing how many episode descriptions of The Office mention each of four characters. Michael, highlighted in gold, is far ahead at 114. Jim at 60, Dwight at 59 and Pam at 55 are shown in blue and are almost tied.">
+            <figcaption><strong>Michael Is in More Episode Summaries Than Anyone.</strong> This bar chart counts how many episode descriptions mention each main character. Michael appears in 114 of 201 descriptions, nearly twice as many as Jim, Dwight or Pam, even though he leaves after Season 7. I learned that text data like this shows who drives the plot summaries, which isn't necessarily the same as who matters most to the show.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ========== Reflection ========== -->
+      <section class="card">
+        <h2>Reflection</h2>
+        <p>Looking back at these projects, the biggest connection I see is that every one of them came from writing code. In p5.js, small changes to angles completely changed the drawing. In Strudel, a few lines turned into layered music. In R, I turned 202 episodes of data into graphs that tell a clear story. This semester I got more comfortable experimenting, changing one thing at a time and seeing what happens, instead of expecting to get it right on the first try. Next, I'd like to explore combining these skills, like using real data to drive generative art or music.</p>
+      </section>
+
+      <p class="cta"><a class="button" href="index.html">&larr; Back to About Me</a></p>
+    </main>
+
+    <footer>
+      <p>Owen Cole &middot; Informatics, Indiana University Bloomington</p>
+    </footer>
+  </body>
+</html>

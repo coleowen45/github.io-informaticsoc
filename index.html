@@ -1,37 +1,58 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Owen's All About Me Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owen Cole | About Me</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-<h1> Welcome to my Webpage</h1>
+    <header class="site-header">
+      <p class="site-title">Owen Cole's Portfolio</p>
+      <nav>
+        <a href="index.html" aria-current="page">About Me</a>
+        <a href="work.html">My Work</a>
+      </nav>
+    </header>
 
+    <main>
+      <h1>Welcome to my Webpage</h1>
 
-<h2> Fun Facts:</h2>
-<ul> 
-<li> My name is Owen Cole.</li>
-<li> I am from Fishers, IN.</li>
-<li> I played football all of my life.</li>
-<li> I am studying Informatics.</li>
-<li> I am also a huge family person.</li>
-</ul>
+      <section class="card">
+        <h2>Fun Facts:</h2>
+        <ul>
+          <li>My name is Owen Cole.</li>
+          <li>I am from Fishers, IN.</li>
+          <li>I played football all of my life.</li>
+          <li>I am studying Informatics.</li>
+          <li>I am also a huge family person.</li>
+        </ul>
+      </section>
 
-<h2> My Education Evoloution</h2>
-<ol>
-  <li> Fall Creek Elementary</li>
-<li> Fall Creek Intermediate</li>
-<li> Fall Creek Junior High</li>
-<li> Hamilton Southeastern Highschool</li>
-<li> Indiana University Bloomington</li>
-</ol>
+      <section class="card">
+        <h2>My Education Evolution</h2>
+        <ol>
+          <li>Fall Creek Elementary</li>
+          <li>Fall Creek Intermediate</li>
+          <li>Fall Creek Junior High</li>
+          <li>Hamilton Southeastern High School</li>
+          <li>Indiana University Bloomington</li>
+        </ol>
+      </section>
 
-<details>
-  <summary>Something I've done that I dont think anyone else has:</summary>
-  <p class="chill">I have watched every Harry Potter Marathon for the last 8 years.</p>
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv_5upi-S6oTcNdkDKth7HAve31v6zoDuSjWiIZ0ClJQ&s=10" alt="A photo of Harry Potter" width="160">
-</details>
- <title>Hello CSS</title>
-    <link rel="stylesheet" href="style.css">
+      <section class="card">
+        <details>
+          <summary>Something I've done that I don't think anyone else has:</summary>
+          <p class="chill">I have watched every Harry Potter Marathon for the last 8 years.</p>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv_5upi-S6oTcNdkDKth7HAve31v6zoDuSjWiIZ0ClJQ&s=10" alt="A photo of Harry Potter" width="160">
+        </details>
+      </section>
 
-</body>
+      <p class="cta"><a class="button" href="work.html">See My Work &rarr;</a></p>
+    </main>
+
+    <footer>
+      <p>Owen Cole &middot; Informatics, Indiana University Bloomington</p>
+    </footer>
+  </body>
 </html>

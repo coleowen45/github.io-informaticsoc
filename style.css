@@ -1,18 +1,176 @@
+/* Shared stylesheet for every page of Owen Cole's portfolio */
+
+:root {
+  --bg: #e8f5e4;          /* soft green, from the original lightgreen page */
+  --card: #ffffff;
+  --navy: #1b2a5c;        /* headings, from the original navy/darkblue */
+  --accent: #2e7d32;      /* green accent */
+  --text: #222222;
+  --muted: #555555;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
-  background-color: lightgreen;
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
   font-family: Arial, sans-serif;
+  line-height: 1.6;
 }
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  background-color: var(--navy);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.site-title {
+  margin: 0;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1.25rem;
+  padding-bottom: 2px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  border-bottom: 2px solid #a5d6a7;
+}
+
+/* ---------- Main layout ---------- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
 h1 {
-  color: darkblue;
-  text-decoration: bold;
+  color: var(--navy);
   text-align: center;
+  font-weight: bold;
 }
+
 h2 {
-  color: navy;
+  color: var(--navy);
+  margin-top: 0;
 }
+
+.intro {
+  text-align: center;
+  color: var(--muted);
+}
+
+.card {
+  background-color: var(--card);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+a {
+  color: var(--accent);
+}
+
+/* ---------- About Me extras ---------- */
 .chill {
   background-color: yellow;
   color: orange;
   font-weight: bold;
   border: 2px solid red;
+  padding: 0.25rem 0.5rem;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.cta {
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  background-color: var(--accent);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: var(--navy);
+}
+
+/* ---------- My Work page ---------- */
+.embed {
+  width: 100%;
+  height: 450px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  background-color: #f4f4f4;
+}
+
+.open-link {
+  font-weight: bold;
+}
+
+.viz-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+}
+
+figcaption {
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+figcaption strong {
+  color: var(--navy);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 1.5rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .embed {
+    height: 320px;
+  }
+  nav a {
+    margin-left: 0;
+    margin-right: 1rem;
+  }
 }
